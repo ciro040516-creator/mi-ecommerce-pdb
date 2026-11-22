@@ -18,21 +18,51 @@ If you are developing a production application, we recommend using TypeScript wi
 
 ## Nombre E-commerce : Proyectos Di&Bere 
 
- 🌐 **Link del proyecto en vivo**: (https://github.com/ciro040516-creator/...).
+Página enfocada en el desarrollo de sitios web e-commerce y creación de micro-aplicaciones que podrán ser usadas en tareas diarias. 
 
-Página enfocada en el desarrollo de sitios web y micro-aplicaciones funcionales diseñados para simplificar y optimizar tu rutina diaria.
+## 🛠️ Stack Tecnológico
 
-## 🚀 Funcionalidades principales
+* **Core:** React + Vite
+* **Lenguaje:** JavaScript
+* **Enrutamiento:** React Router DOM
 
-## 🛠️ Tecnologías utilizadas
+## ⚙️ Instalación y Configuración
 
-- **HTML5**: estructura...
-- **CSS3**: estilos y diseño responsivo.
-- **JavaScript (ES6+)**:
-- **React JS**: 
-
-## 💻 Cómo ejecutar el proyecto
-
-1. Clonar el repositorio:
+**Clona el repositorio:**
    ```bash
-   git clone https://github.com/ciro040516-creator/...
+   git clone https://github.com/ciro040516-creator/mi-ecommerce-pdb.git
+   ```
+
+**Instala las dependencias:**
+   ```bash
+   npm install
+   ```
+**Inicia el servidor de desarrollo:**
+   ```bash
+   npm run dev
+   ```
+
+## 📜 Scripts Disponibles
+
+* `npm run dev`: Levanta el entorno de desarrollo con Hot Module Replacement (HMR).
+* `npm run build`: Compila y empaqueta la aplicación para producción en la carpeta `dist/`.
+* `npm run preview`: Sirve localmente la build de producción para hacer pruebas previas al despliegue.
+* `npm run lint`: Ejecuta ESLint para revisar problemas de sintaxis o estilo.
+
+## 📁 Estructura del Proyecto
+
+```text
+src/  
+├── assets/         
+├── components/
+├── public/          
+├── node_modules     
+└── .gitignore      
+├── eslint.config.js 
+└── index.html
+├── package-lock.json
+└── package.json
+├── README.md 
+└── vite.config.js
+```
+
