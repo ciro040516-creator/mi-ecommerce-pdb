@@ -47,4 +47,16 @@ src/
 ├── README.md 
 └── vite.config.js
 ```
+## 📁 Components:
+
+* **Navbar:** Barra de navegación superior que contiene el logo, los enlaces a las categorías principales y el acceso al carrito.
+* **CartWidget:** Icono del carrito de compras ubicado en la barra de navegación, acompañado de un indicador numérico con la cantidad de productos agregados.
+* **SeccionText:**Componente reutilizable destinado a mostrar títulos, subtítulos o mensajes informativos destacados en distintas secciones de la página que puede modificarse con el objetivo de generar una pagina con un mejor visual.
+* **ProductCard:**Tarjeta individual que presenta la información resumida de un producto (imagen, nombre, precio). Falta agregar el botón para ver su detalle y/o agregarlo al carrito.
+* **ItemListContainer:** Contenedor principal encargado de gestionar el estado, obtener el listado de productos/servicios disponibles y renderizar las tarjetas (ProductCard) en el catálogo.
+* **Footer:** Pie de página con información adicional del comercio, enlaces secundarios, redes sociales y derechos de autor.  
+
+## 📁 Helpers:
+
+* **Api:** Seccion que contiene datos trabajados con el props.
 
