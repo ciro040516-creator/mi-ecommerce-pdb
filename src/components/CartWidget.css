@@ -1,0 +1,15 @@
+.cart{
+    background-color: white;
+    padding: 0.5rem;
+    border-radius: 10%;
+    font-size: 1rem;
+}
+
+.cart span{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.cart:hover{
+    color: white;
+    background-color: #08afbe;
+    }

@@ -1,11 +1,16 @@
-
-import './App.css'
+import Navbar from "./components/Navbar"
+import SeccionText from "./components/SeccionText"
+import ItemListContainer from "./components/ItemListContainer"
+import Footer from "./components/Footer"
 
 function App() {
 
   return (
     <>
-    <h1>Bienvenidos Proyectos Di&Bere</h1>
+    <Navbar />
+    <SeccionText/>
+    <ItemListContainer/>
+    <Footer/>
     </>
   )
 }
