@@ -4,6 +4,7 @@ import './SeccionText.css'
 function SeccionText (){
     return (
         <div className="text">
+            <h1>Bienvenidos a ProyectosDi&Bere</h1>
             <p>Todo gran proyecto nace de la búsqueda de nuevas oportunidades. Así
             nació Proyectos Di&Bere, con la misión de impulsar el crecimiento digital de tu empresa.</p>
             <p>Desarrollamos sitios web modernos, rápidos y optimizados que trasladan la calidez de tu negocio físico al mundo online. Dar el primer paso

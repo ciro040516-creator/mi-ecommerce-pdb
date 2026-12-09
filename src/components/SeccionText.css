@@ -2,6 +2,26 @@
     margin: 2rem;
 }
 
+.text h1{
+    font-size: 3rem;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    margin: 2rem;
+    animation: mover 4s ease-in-out 0s infinite;
+}
+
+    @keyframes mover{
+        40% {
+            color: rgb(15, 170, 232);
+        }
+        40% {
+            color: rgb(148, 11, 227);
+        }
+        20% {
+            color: rgb(239, 11, 102);      
+}
+    }
+
 
 .text p{
     font-size: 1rem;

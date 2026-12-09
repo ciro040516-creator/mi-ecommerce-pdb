@@ -5,11 +5,12 @@ import './ProductCard.css'
 function ItemListContainer (){
     return(
         <>
-        <h2>Propuestas</h2>
+        <h2 className="services">Servicios</h2>
         <div className="product">
         {productos.map((opcion)=>(
         <ProductCard
         key= {opcion.id}
+        anchorID={opcion.anchorID}
         title= {opcion.title}
         text= {opcion.text}
         item1= {opcion.item1}

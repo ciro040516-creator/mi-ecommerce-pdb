@@ -3,6 +3,8 @@ import SeccionText from "./components/SeccionText"
 import ItemListContainer from "./components/ItemListContainer"
 import Footer from "./components/Footer"
 
+import './App.css'
+
 function App() {
 
   return (

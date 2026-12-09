@@ -2,7 +2,7 @@ import './ProductCard.css'
 
 function ProductCard(props){
     return(
-    <div className="card-product">
+    <div id={props.anchorID} className="card-product">
     <h3>{props.title}</h3>
     <p>{props.text}</p>
     <p>✔{props.item1}</p>

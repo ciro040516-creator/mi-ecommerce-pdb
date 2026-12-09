@@ -34,6 +34,7 @@ h2{
     background-image: linear-gradient(to top, #fff1eb 0%, #ace0f9 100%);
     margin: 0.5rem;
     box-shadow:0rem 0.3rem 0.6rem rgb(0, 0, 0, 0.3);
+    scroll-margin-top: 100px;
 }
 
 .card-product h3{
