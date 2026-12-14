@@ -1,9 +1,10 @@
-import './CartWidget.css'
+import '../App.css'
+import { FiShoppingCart } from "react-icons/fi";
 
-function CartWidget (){
+function CartWidget ({className}){
     return (
-        <div className="cart">
-            🛒
+        <div className={className}>
+            <FiShoppingCart />
             <span>0</span>
         </div>
     )
