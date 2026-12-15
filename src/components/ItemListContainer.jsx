@@ -1,22 +1,22 @@
 import ItemList from './ItemList'
-import {getService} from '../mock/asyncMock'
+import {getProduct} from '../mock/asyncMock'
 import {useState, useEffect} from 'react'
 
 function ItemListContainer (){
-const [service, setService]= useState([]);
+const [product, setProduct]= useState([]);
 
 
 useEffect(()=>{
-getService().then((serv)=> setService(serv))
+getProduct().then((prod)=> setProduct(prod))
 }, []);
 
-console.log('ItemListContainer', service);
+console.log('ItemListContainer', product);
 
     return(
         <>
-        <h2>Servicios</h2>
+        <h2 className='fs-2 text-white text-center titleGrand'>Servicios</h2>
         
-    <ItemList service={service} />
+    <ItemList data={product} />
     
     </>
     )

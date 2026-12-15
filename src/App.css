@@ -76,6 +76,11 @@ body{
     padding: 0.5rem;
 }
 
+.titleGrand{
+    background-image: linear-gradient(40deg, #8f72ee 0%, #e521d1 50%, #fc04ba 100%);
+    padding: 1rem;
+}
+
 .card{
     display: flex;
     justify-content: center;

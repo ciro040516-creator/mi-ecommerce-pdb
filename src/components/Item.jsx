@@ -2,17 +2,17 @@ import React from 'react'
 import Button from 'react-bootstrap/Button';
 import Card from 'react-bootstrap/Card';
 
-function Item({serv}) {
+function Item({prod}) {
   return (
     <Card style={{ width: '20rem' }}>
-      <Card.Img variant="top" src={serv.img} />
+      <Card.Img variant="top" src={prod.img} />
       <Card.Body>
-        <Card.Title>{serv.title}</Card.Title>
+        <Card.Title>{prod.name}</Card.Title>
         <Card.Text>
-         {serv.description}
+         {prod.description}
          </Card.Text>
          <Card.Text>
-         {serv.price}
+         {prod.price}
         </Card.Text>
         <Button variant="primary">Ver más...</Button>
       </Card.Body>
